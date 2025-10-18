@@ -1,0 +1,48 @@
+.registro-container {
+  display: flex;
+  flex-direction: column;
+  max-width: 400px; 
+  margin: 20px auto; 
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+}
+
+
+.full-width {
+  width: 100%;
+  margin-bottom: 5px;
+}
+
+
+.checkbox-container {
+  margin-top: 10px;
+  margin-bottom: 15px;
+}
+
+
+.errors small {
+  color: #f44336; 
+  font-size: 12px;
+}
+
+
+.checkbox-error {
+  margin-top: 5px;
+  margin-left: 2px;
+}
+
+
+.group-error {
+  margin-top: -10px; 
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  margin: 0 auto;
+  
+}
